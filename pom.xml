@@ -36,7 +36,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <localized.jars.classifier>i18n</localized.jars.classifier>
         <commons.version>3.1.2</commons.version>
-        <freemarker.version>2.3.34</freemarker.version>
+        <freemarker.version>2.3.35</freemarker.version>
         <metrics-core.version>4.2.30</metrics-core.version>
         <bc.fips.version>2.1.2</bc.fips.version>
         <bctls.fips.version>2.1.23</bctls.fips.version>
@@ -44,7 +44,7 @@
         <maven.compiler.target>11</maven.compiler.target>
         <maven.compiler.source>11</maven.compiler.source>
         <!-- OSGi bundles properties -->
-        <opendj.osgi.import.additional />
+        <opendj.osgi.import.additional/>
         <!--
          | Use provide:=true to disallow mixing OpenDJ and ForgeRock resource versions.
          | it change the version policy from == + to == =+  [2.0,3) [2.0,2.1)
@@ -556,7 +556,7 @@
                         <projectName>${product.name}</projectName>
                         <projectVersion>${project.version}</projectVersion>
                         <releaseVersion>${project.version}</releaseVersion>
-                        <googleAnalyticsId />
+                        <googleAnalyticsId/>
                     </configuration>
                 </plugin>
 
